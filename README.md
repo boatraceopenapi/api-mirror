@@ -21,6 +21,8 @@
 
 ## 🌐 エンドポイント
 
+対応期間: **前年の01月01日以降**（本家と同じ）
+
 ```bash
 https://boatraceopenapi.github.io/api-mirror/v1/YYYY/YYYYMMDD.json
 ```
@@ -30,6 +32,8 @@ https://boatraceopenapi.github.io/api-mirror/v1/YYYY/YYYYMMDD.json
 - 日付は日本標準時（JST / UTC+9）基準
 
 > データが存在しない日付（対応期間外・未来日付など）を指定した場合、GitHub Pages の仕様により HTTP 404 が返されます。
+
+前年より前のデータは、[boatraceopenapi/api-archive](https://github.com/boatraceopenapi/api-archive) で配信しています。
 
 ---
 
